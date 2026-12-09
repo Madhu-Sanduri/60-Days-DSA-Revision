@@ -16,12 +16,9 @@ public class SubarraySumEquals {
             if(!hashMap.isEmpty() && hashMap.containsKey(res)){
                 count+=hashMap.get(res);
             }
-
             hashMap.put(prefixSum,hashMap.getOrDefault(prefixSum,0)+1);
         }
-
         return count;
-
     }
 
     static void main(String[] args) {
